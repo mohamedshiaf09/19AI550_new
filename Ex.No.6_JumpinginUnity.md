@@ -55,5 +55,4 @@ public class PlayerJump : MonoBehaviour
 
 ### Result:
 Thus the simple jumping behavior was implemented successfully.
-### Result:
-Thus the simple jumping behavior was implemented successfully.
+
